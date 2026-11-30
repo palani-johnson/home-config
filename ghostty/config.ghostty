@@ -1,0 +1,26 @@
+theme = dark:Dark+,light:Apple System Colors Light
+window-theme = auto
+cursor-style = bar
+cursor-style-blink = true
+
+command = nu
+
+copy-on-select = false
+
+window-padding-x = 10
+window-padding-y = 10
+window-show-tab-bar = always
+
+unfocused-split-opacity = 1.0
+
+resize-overlay = never
+focus-follows-mouse = true
+clipboard-trim-trailing-spaces = true
+
+quit-after-last-window-closed = true
+quit-after-last-window-closed-delay = 5m
+confirm-close-surface = false
+gtk-single-instance = true
+
+# Machine-specific settings, loaded after this file so they can override it.
+config-file = ?~/.config/ghostty/machine.ghostty

@@ -1,0 +1,11 @@
+[formatting]
+align_entries = false
+column_width  = 100
+reorder_keys  = true
+
+
+[[rule]]
+include = ["**/pyproject.toml"]
+keys    = ["project.dependencies", "project.optional-dependencies", "dependency-groups"]
+
+formatting = { reorder_arrays = true }

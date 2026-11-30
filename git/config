@@ -1,0 +1,47 @@
+[core]
+	pager = "bat"
+
+[help]
+	format = "web"
+
+[init]
+	defaultBranch = "main"
+
+[pull]
+	autoStash = true
+	rebase = true
+
+[push]
+	followTags = true
+	autoSetupRemote = true
+
+[branch]
+	autoSetupMerge = simple
+
+[user]
+	email = "palanijohnson@gmail.com"
+	name = "Palani Johnson"
+
+[fetch]
+	parallel = 4
+	prune = true
+	pruneTags = false
+
+[http]
+	maxRequests = 12
+	lowSpeedLimit = 1000
+	lowSpeedTime = 60
+	postBuffer = 524288000
+
+[checkout]
+	workers = -1
+
+[url "git@github.com:"]
+	insteadOf = "https://github.com/"
+
+[log]
+	date = "iso"
+
+# Machine-specific settings (e.g. work email, maintenance repos). Last, so it can override.
+[include]
+	path = ~/.config/git/machine

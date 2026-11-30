@@ -1,0 +1,12 @@
+# Machine-specific hosts and keys. First, because ssh uses the first value it finds.
+Include ~/.ssh/config.d/*
+
+Host github.com
+  AddKeysToAgent yes
+  IdentityFile ~/.ssh/github_id_ed25519
+  ControlMaster auto
+  ControlPath ~/.ssh/cm-%r@%h:%p
+  ControlPersist 10m
+
+Host codeberg.org
+  IdentityFile ~/.ssh/codeberg_id_ed25519

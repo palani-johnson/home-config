@@ -1,0 +1,29 @@
+#:schema https://raw.githubusercontent.com/palani-johnson/symsync/main/schemas/symsync.schema.json
+
+[[packages.btop.links]]
+target = "~/.config/btop"
+
+[[packages.claude.links]]
+target = "~/.config/claude"
+
+[[packages.ghostty.links]]
+target = "~/.config/ghostty"
+
+[[packages.git.links]]
+target = "~/.config/git"
+
+[[packages.npm.links]]
+target = "~/.config/npm"
+
+[[packages.nushell.links]]
+target = "~/.config/nushell"
+
+[[packages.ssh.links]]
+target = "~/.ssh"
+
+[[packages.taplo.links]]
+target = "~"
+rename = [{ from = "*", to = ".{1}" }]
+
+[[packages.zed.links]]
+target = "~/.config/zed"

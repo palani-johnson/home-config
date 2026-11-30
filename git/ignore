@@ -1,0 +1,8 @@
+
+*.local/
+*.local.*
+
+.zed/
+
+# Mac stuff
+.DS_Store

@@ -1,0 +1,181 @@
+{
+  "preview_tabs": {
+    "enable_keep_preview_on_code_navigation": true,
+    "enable_preview_multibuffer_from_code_navigation": true,
+    "enable_preview_from_file_finder": true,
+  },
+  "tab_bar": {
+    "show_pinned_tabs_in_separate_row": false,
+  },
+  "title_bar": {
+    "show_worktree_name": true,
+  },
+  "diff_view_style": "split",
+  "markdown_preview": {
+    "font_size": 16,
+  },
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+  },
+
+  // look and feel
+
+  "icon_theme": {
+    "mode": "system",
+    "light": "Colored Zed Icons Theme Light",
+    "dark": "Colored Zed Icons Theme Dark",
+  },
+  "theme": {
+    "mode": "system",
+    "light": "Ayu Light",
+    "dark": "Ayu Dark",
+  },
+  "buffer_font_family": "JetBrainsMono Nerd Font",
+  "buffer_font_size": 12,
+  "tabs": {
+    "file_icons": true,
+    "git_status": true,
+    "show_diagnostics": "all",
+  },
+  "outline_panel": { "dock": "left" },
+  "collaboration_panel": { "button": false, "dock": "right" },
+  "git_panel": {
+    "tree_view": true,
+    "dock": "right",
+    "file_icons": true,
+  },
+  "git": {
+    "gutter_debounce": 500,
+    "inline_blame": {
+      "location": "status_bar",
+      "show_commit_summary": true,
+    },
+    "auto_fetch": {
+      "enabled": true,
+    },
+    "branch_picker": {
+      "show_author_name": true,
+    },
+  },
+  "project_panel": {
+    "hide_root": false,
+    "sort_mode": "directories_first",
+    "starts_open": false,
+    "git_status_indicator": false,
+    "diagnostic_badges": false,
+    "bold_folder_labels": true,
+    "auto_reveal_entries": true,
+    "dock": "left",
+    "entry_spacing": "standard",
+    "git_status": true,
+  },
+
+  // terminal
+
+  "terminal": {
+    "dock": "bottom",
+    "cursor_shape": "bar",
+    "blinking": "on",
+    "button": true,
+    "detect_venv": "off",
+    "shell": { "program": "nu" },
+    "toolbar": { "breadcrumbs": false },
+    "env": {
+      "EDITOR": "zed --wait",
+      "VISUAL": "zed --wait",
+    },
+  },
+  "cli_default_open_behavior": "new_window",
+
+  // editing
+
+  "autosave": "on_focus_change",
+  "ensure_final_newline_on_save": true,
+  "tab_size": 2,
+  "format_on_save": "on",
+
+  "languages": {
+    "Nix": {
+      "semantic_tokens": "combined",
+      "language_servers": ["nil"],
+    },
+    "Python": {
+      "semantic_tokens": "combined",
+      "code_actions_on_format": { "source.fixAll.ruff": true },
+      "language_servers": ["ruff", "!ty", "basedpyright"],
+    },
+    "Rust": {
+      "semantic_tokens": "combined",
+      "tab_size": 4,
+    },
+  },
+
+  "lsp": {
+    "nil": {
+      "settings": {
+        "formatting": {
+          "command": ["alejandra"],
+          "nix": {
+            "flake": {
+              "autoArchive": true,
+              "autoEvalInputs": true,
+            },
+          },
+        },
+      },
+    },
+  },
+
+  // AI
+  "agent_servers": {
+    "claude-acp": {
+      "type": "registry",
+    },
+  },
+
+  "agent": {
+    "threads_sidebar": { "auto_open": false, "position": "right" },
+    "notify_when_agent_waiting": "never",
+    "sandbox_permissions": {
+      "allow_unsandboxed": true,
+      "allow_fs_write_all": true,
+      "allow_all_hosts": true,
+    },
+    "show_merge_conflict_indicator": false,
+    "cancel_generation_on_terminal_stop": false,
+    "flexible": false,
+    "dock": "right",
+    "use_modifier_to_send": true,
+    "tool_permissions": { "default": "allow" },
+    "default_profile": "write",
+    "default_model": {
+      "effort": "high",
+      "provider": "copilot_chat",
+      "model": "claude-opus-5.5",
+      "enable_thinking": true,
+    },
+    "favorite_models": [],
+    "model_parameters": [],
+  },
+
+  "edit_predictions": {
+    "allow_data_collection": "no",
+    "mode": "subtle",
+    "provider": "copilot",
+  },
+
+  // files
+
+  "file_types": {
+    "Dockerfile": ["Dockerfile.*"],
+  },
+
+  "file_scan_exclusions": [
+    "**/__pycache__/",
+    "**/.git/",
+    "**/.pytest_cache/",
+    "**/*.egg-info",
+    "**/.DS_Store",
+  ],
+}
