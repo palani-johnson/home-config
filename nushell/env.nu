@@ -6,4 +6,4 @@ mkdir $nu.cache-dir
 mkdir ($nu.data-dir | path join "vendor" "autoload")
 
 # nu-prompt checkout, set NU_PROMPT_DIR when it is not in ~/Projects
-$env.NU_LIB_DIRS = $env.NU_LIB_DIRS? | default [] | append ($env.NU_PROMPT_DIR? | default ($nu.home-path | path join "Projects" "nu-prompt"))
+$env.NU_LIB_DIRS = $env.NU_LIB_DIRS? | default [] | append ($env.NU_PROMPT_DIR? | default ($env.HOME | path join "Projects" "nu-prompt"))
