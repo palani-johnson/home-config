@@ -11,9 +11,6 @@
     "show_worktree_name": true,
   },
   "diff_view_style": "split",
-  "markdown_preview": {
-    "font_size": 16,
-  },
   "telemetry": {
     "diagnostics": false,
     "metrics": false,
@@ -135,6 +132,13 @@
   },
 
   "agent": {
+    "auto_compact": {
+      "threshold": "90%"
+    },
+    "message_editor_min_lines": 5,
+    "thinking_display": "always_collapsed",
+    "expand_edit_card": false,
+    "expand_terminal_card": false,
     "threads_sidebar": { "auto_open": false, "position": "right" },
     "notify_when_agent_waiting": "never",
     "sandbox_permissions": {
