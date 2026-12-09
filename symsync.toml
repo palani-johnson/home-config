@@ -4,6 +4,7 @@
 target = "~/.config/btop"
 
 [[packages.claude.links]]
+direct = true
 target = "~/.config/claude"
 
 [[packages.ghostty.links]]
@@ -22,8 +23,8 @@ target = "~/.config/nushell"
 target = "~/.ssh"
 
 [[packages.taplo.links]]
-target = "~"
 rename = [{ from = "*", to = ".{1}" }]
+target = "~"
 
 [[packages.zed.links]]
 target = "~/.config/zed"
