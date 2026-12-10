@@ -1,4 +1,5 @@
 use std/util null_device
+use modules *
 
 $env.config = {
   show_banner: false
