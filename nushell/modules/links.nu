@@ -15,13 +15,15 @@ def assert-link-path [link: string, force: bool] {
   }
 }
 
+type LinkTarget = record<link: path, target: path>
+
 # Create a symbolic link at `link` that points to `target`. Missing parent directories of `link` are created.
 export def symlink [
   link: path # Path of the new link
   target: string # Path the link points to. A relative path is relative to the directory of `link`.
   --force (-f) # Replace a file or link that is already at `link`
   --dangling (-d) # Allow a target that does not exist
-]: nothing -> record {
+]: nothing -> LinkTarget {
   if $nu.os-info.family != "unix" {
     error make -u { msg: "symlink is only implemented for unix systems" }
   }
@@ -48,7 +50,7 @@ export def hardlink [
   link: path # Path of the new link
   target: path # Existing file to link to
   --force (-f) # Replace a file that is already at `link`
-]: nothing -> record {
+]: nothing -> LinkTarget {
   if $nu.os-info.family != "unix" {
     error make -u { msg: "hardlink is only implemented for unix systems" }
   }
