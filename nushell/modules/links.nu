@@ -3,8 +3,8 @@
 # Stop if `link` is a directory, or if it exists and `force` is not set.
 def assert-link-path [link: string, force: bool] {
   # `path type` does not follow symlinks, so a symlink to a directory is "symlink".
-  let type = $link | path type
-  if ($type | is-empty) { return }
+  let type = $link | path type | default ""
+  if $type == "" { return }
 
   if $type == "dir" {
     error make -u { msg: $"($link) is a directory" }
