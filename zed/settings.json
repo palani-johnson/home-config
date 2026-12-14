@@ -134,6 +134,11 @@
   },
 
   "agent": {
+    "commit_message_model": {
+      "provider": "copilot_chat",
+      "model": "claude-opus-5.5",
+      "enable_thinking": false
+    },
     "auto_compact": {
       "threshold": "90%",
     },
@@ -175,6 +180,7 @@
 
   "file_types": {
     "Dockerfile": ["Dockerfile.*"],
+    "YAML": ["actions.lock"]
   },
 
   "file_scan_exclusions": [
