@@ -69,7 +69,7 @@ def fish-completer [spans: list<string>] {
   let escaped = $spans | str replace --all "'" "\\'" | str join ' '
 
   fish --command $"complete '--do-complete=($escaped)'"
-  | from tsv --flexible --noheaders --no-infer
+  | from tsv --flexible --noheaders
   | rename value description
   | upsert value { |row|
       let val = $row.value
